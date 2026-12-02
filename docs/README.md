@@ -66,6 +66,7 @@ The same pages are published on [cloomba.com](https://cloomba.com).
 - [What are communities on Cloomba?](help/about-communities.md)
 - [Creating a community](help/create-community.md)
 - [Community newsletters](help/community-newsletters.md)
+- [Community pages](help/community-pages.md)
 - [Community admins and ownership](help/community-admins.md)
 - [Moving an event to another community](help/move-event-to-community.md)
 - [Submitting an event to a community](help/submit-event-to-community.md)
@@ -148,6 +149,7 @@ The same pages are published on [cloomba.com](https://cloomba.com).
 ### Company
 - [About Cloomba](info/about.md)
 - [Why a European alternative](info/mission.md)
+- [Event planning](info/event-planning.md)
 - [Contact Us](info/contact.md)
 - [Press & Media Kit](info/press.md)
 

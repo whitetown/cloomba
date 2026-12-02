@@ -22,6 +22,8 @@ Cloomba is operated by **WhiteTown s.r.o.**, Narcisova 38, 821 01 Bratislava, Sl
 
 **Event data** — event titles, descriptions, locations, dates, cover images, and other details you enter when creating or editing an event.
 
+**Invitations** — when you invite people to your event, we keep the email address of each person you invite. In the Cloomba app you can pick them from your phone's contacts: the app reads your contacts only after you allow it, and only the name and email address of the people you select are sent to us. We use these addresses to send the invitation, to recognize the invitee when they sign in, and to avoid inviting the same person twice. We delete an invitation after its event has ended.
+
 **Attendance data** — RSVP status, ticket type, check-in records, and any answers you provide to organizer registration questions.
 
 **Media** — photos and videos you upload to events, together with any captions you add.

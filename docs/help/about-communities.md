@@ -24,15 +24,16 @@ Communities work well for:
 
 ### What is on a community page
 
-Every community has its own public address on cloomba.com. The page shows:
+Every community has its own public address on cloomba.com. The page shows the name, logo, and banner, the home city, and any links the organizer added, with **Follow** and a **…** menu to subscribe in Google Calendar, Apple Calendar, or Outlook, or by RSS. **Submit Event** is in the **…** menu when the community accepts events from other organizers.
 
-- The name, description, logo, and banner, with the home city and any links the organizer added
-- Upcoming and past events — as a list, or on a week, month, or day grid
-- The people behind it: organizers, speakers, and partners
-- **Follow**, and a **…** menu to subscribe in Google Calendar, Apple Calendar, or Outlook, or by RSS
-- **Become a member** — the free membership every community has, and any tiers its organizers add
-- Once you join, your membership's badge instead — it opens your member area
-- **Submit Event** in the **…** menu, when the community accepts events from other organizers
+Its tabs:
+
+- **Home** — the description, upcoming and past events (as a list, or on a week, month, or day grid), and the people behind it: organizers, speakers, and partners
+- **About** — the community's [pages](/help/community-pages): its rules, a code of conduct, anything its organizers write, some of it for members only
+- **Newsletters** — the community's [newsletters](/help/community-newsletters) you can read
+- **Become a member** — the free membership every community has, and any tiers its organizers add. Once you join, it shows your membership and opens your membership page
+
+**About** and **Newsletters** show when there is something on them you can read.
 
 ---
 
@@ -66,7 +67,7 @@ Any Cloomba user can follow a community. Followers see its upcoming events in **
 
 ### Memberships
 
-Every community offers a free membership, and its organizers can add tiers of their own — free or paid, open to everyone or approved one by one. Joining shares your name, your account email and your answers to the community's questions with its organizers; following shares nothing. Members see members-only events on the community page and can buy members-only tickets. Joining makes you a follower too, and leaving a membership keeps you following.
+Every community offers a free membership, and its organizers can add tiers of their own — free or paid, open to everyone or approved one by one. Joining shares your name, your account email and your answers to the community's questions with its organizers; following shares nothing. Members see members-only events on the community page, can buy members-only tickets, and read its members-only pages. Joining makes you a follower too, and leaving a membership keeps you following.
 
 An organizer can ban someone from the **People** tab: their membership ends, they stop following, and they can't join, follow or submit events to the community until an organizer lifts the ban.
 
@@ -74,7 +75,7 @@ An organizer can ban someone from the **People** tab: their membership ends, the
 
 ### Writing to your followers
 
-From the community's Newsletters tab, the owner or an admin can email everyone the community has reached: people who follow it, people who came to its events, and contacts added on the People tab. Every email carries an unsubscribe link, and anyone can turn community newsletters off in their notification settings. See [Community newsletters](/help/community-newsletters).
+From the **Newsletters** tab of the community's manage page, the owner or an admin can email everyone the community has reached: people who follow it, people who came to its events, and contacts added on the People tab. Each newsletter can also be read on the community page's **Newsletters** tab. Every email carries an unsubscribe link, and anyone can turn community newsletters off in their notification settings. See [Community newsletters](/help/community-newsletters).
 
 ---
 

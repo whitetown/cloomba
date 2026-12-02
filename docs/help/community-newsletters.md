@@ -48,7 +48,20 @@ Groups add up: the newsletter goes to everyone in any group you picked, and a pe
 - The message supports [markdown](/help/markdown).
 - The email shows the community's name as the sender. Replies go to whoever wrote it.
 
-A sent newsletter cannot be taken back.
+A newsletter's emails cannot be taken back once sent.
+
+---
+
+### On the community page
+
+Every newsletter you send can also be read on the community page, on its **Newsletters** tab, and its email carries a **Read on the web** link there. Who finds it on the tab depends on whom you sent it to:
+
+- **Everyone** or **Followers** — anyone, signed in or not, and search engines can find it. People who unsubscribed can still read it there.
+- **Guests**, **Manual**, a tier or a tag — signed-in people who are in that group when they open the tab.
+
+The owners and admins see every newsletter. The **Read on the web** link opens the newsletter for whoever has it, a forwarded email included; that is how people added under **Additional emails** read it. The copy from **Send test to me** goes out before the newsletter is sent, so it carries no link. A personal calendar has no public page, so its newsletters stay in email.
+
+**Remove**, on a newsletter on the tab or on its own page, takes it off the web: it leaves the Newsletters tab and **Past newsletters**, and its link stops opening. The emails already sent stay in people's inboxes, and still count towards the community's email allowances.
 
 ---
 
@@ -56,7 +69,7 @@ A sent newsletter cannot be taken back.
 
 For 30 days after sending, a newsletter in **Past newsletters** has a **Follow up** menu. Both options open the composer with that newsletter's subject and message, and you can edit both.
 
-- **Send to more people** — for a group you forgot, or a version with a different link for another group. Pick the new recipients; anyone who already got this newsletter is skipped. It stays one newsletter in the list, with the new total.
+- **Send to more people** — for a group you forgot, or a version with a different link for another group. Pick the new recipients; anyone who already got this newsletter is skipped. It stays one newsletter in the list, with the new total, and its web copy shows the new version to everyone, the people who got the first one included.
 - **Send to the same people** — to correct a date, a place, or a link. It goes to everyone who got the original, except anyone who has unsubscribed or whose address bounced since. It appears in the list as a new newsletter.
 
 After 30 days, write a new newsletter instead.
@@ -65,7 +78,7 @@ After 30 days, write a new newsletter instead.
 
 ### Past newsletters
 
-The list shows each newsletter with how many were sent, how many bounced, how many were marked as spam, and how many people unsubscribed. Cloomba does not track whether anyone opened a newsletter or clicked a link.
+The list shows each newsletter with the groups it was sent to under **Sent to**, the date, and how many were sent. **Stats** shows how many bounced, were marked as spam, and unsubscribed, in that order, once any of them is above zero. Select a newsletter to open its web copy. Cloomba does not track whether anyone opened a newsletter or clicked a link.
 
 ---
 

@@ -18,7 +18,7 @@ Open the community page and select **Follow**. If you are not signed in, a sign-
 
 You can also follow from an event page: when the event belongs to a community, the community is shown under **Presented by**, with a Follow button beside it. In the mobile apps, Follow is on the community page as well.
 
-Beside Follow, **Become a member** joins the community. Once you join, the community page shows a badge with your membership instead — **Member**, or the name of your tier — and it opens your member area.
+**Become a member** on the community page joins the community. Once you join, the page shows your membership instead — **Member**, or the name of your tier, or **Application sent** while the organizers decide — and it opens your membership page.
 
 ---
 
@@ -27,7 +27,7 @@ Beside Follow, **Become a member** joins the community. Once you join, the commu
 - A notification when a new event is added to the community — sent once the organizer has finished setting it up, and only for events that are still ahead
 - The community's upcoming events in **Following** in your account, together with everything else you follow
 - The community on your Communities page
-- Newsletters the organizer sends to followers
+- Newsletters the organizer sends to followers, which you can also read on the community's **Newsletters** tab — see [Community newsletters](/help/community-newsletters)
 
 Following a community does not register you for any event — you still register for each one individually.
 
@@ -45,11 +45,13 @@ The **…** menu at the end of the row subscribes your calendar app to the commu
 
 Every community has a free membership: select **Become a member** on its page. Its organizers can add tiers of their own — free or paid, with members-only events and tickets — and you pick one when you join. Following shares nothing with the organizers; joining a membership shares your name, your account email and your answers to the community's questions. Joining makes you a follower too. Leaving a membership keeps you following the community; unfollowing does not end a membership.
 
+Members also read the pages a community keeps for its members, on its **About** tab — see [Community pages](/help/community-pages).
+
 ---
 
 ### Unfollowing
 
-Open the community page and select **Following** — it turns back to Follow. As a member, you unfollow in your member area: untick **Inform me about new events and newsletters from the community**. Either way, the notifications and the community's newsletters stop together. The unsubscribe link in a newsletter does the same, and following again turns both back on.
+Open the community page and select **Following** — it turns back to Follow. As a member, you unfollow on your membership page: untick **Inform me about new events and newsletters from the community**. Either way, the notifications and the community's newsletters stop together. The unsubscribe link in a newsletter does the same, and following again turns both back on.
 
 ---
 

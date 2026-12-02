@@ -18,7 +18,8 @@ Admins have the owner's trust. They can:
 
 - Edit the community and add events to it
 - Review submissions from other organizers
-- See the **People** tab and write [newsletters](/help/community-newsletters)
+- See the **People** tab, and write [newsletters](/help/community-newsletters) and remove them from the web
+- Write the community's [pages](/help/community-pages), staff-only ones included
 - Invite the community's people to its events — see [Inviting guests](/help/invite-guests)
 - See the community's [payment accounts](/help/payment-accounts) and choose one of them for an event
 
