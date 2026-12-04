@@ -1,7 +1,7 @@
 # Cloomba — Community & Issues
 
 **[Cloomba](https://cloomba.com)** is an EU-hosted, GDPR-by-design event platform — RSVPs, paid
-ticketing, and a live media wall for your events. Built in Europe, for Europe. Available on the
+ticketing, and live photos for your events. Built in Europe, for Europe. Available on the
 [web](https://cloomba.com), [iOS](https://apps.apple.com/app/cloomba), and
 [Android](https://play.google.com/store/apps/details?id=com.cloomba).
 

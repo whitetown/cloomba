@@ -58,7 +58,7 @@
   description: Paid tickets
 - name: "area: media-wall"
   color: c5def5
-  description: Photos, video & social wall
+  description: Event photos & videos
 - name: "area: auth"
   color: c5def5
   description: Sign-in & accounts
