@@ -100,6 +100,8 @@ The same pages are published on [cloomba.com](https://cloomba.com).
 - [Deleting your account](help/delete-account.md)
 - [Exporting your data](help/data-export.md)
 - [Keeping your account secure](help/account-security.md)
+- [Use Cloomba from an AI assistant](help/ai-assistants.md)
+- [Cloomba MCP server](help/mcp-server.md)
 
 ### For attendees
 - [How to discover events near you](help/find-events.md)

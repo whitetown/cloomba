@@ -20,6 +20,8 @@ Cloomba is operated by **WhiteTown s.r.o.**, Narcisova 38, 821 01 Bratislava, Sl
 
 **Profile data** — your chosen username, bio, and any links you add to your public profile.
 
+**Optional profile details** — your gender and year of birth. We use them only for anonymous analytics.
+
 **Event data** — event titles, descriptions, locations, dates, cover images, and other details you enter when creating or editing an event.
 
 **Invitations** — when you invite people to your event, we keep the email address of each person you invite. In the Cloomba app you can pick them from your phone's contacts: the app reads your contacts only after you allow it, and only the name and email address of the people you select are sent to us. We use these addresses to send the invitation, to recognize the invitee when they sign in, and to avoid inviting the same person twice. We delete an invitation after its event has ended.
@@ -30,7 +32,9 @@ Cloomba is operated by **WhiteTown s.r.o.**, Narcisova 38, 821 01 Bratislava, Sl
 
 **Communications** — messages sent via event updates, and your notification preferences.
 
-**Technical data** — IP address, browser type, device type, and usage logs collected automatically when you use the platform. We use this data to operate the service securely and to fix bugs.
+**Connected assistants** — when you connect an AI assistant such as Claude or ChatGPT to your account, we keep its name, when you connected it and when it last used your account. We also keep a log of the changes it makes for you, such as the events it creates or the guests it checks in.
+
+**Technical data** — IP address, browser type, device type, and usage logs collected automatically when you use the platform. We use this data to operate the service securely and to fix bugs. We also use it for anonymous analytics by country and language.
 
 **Payment data** — if you purchase a ticket, payment is processed by Stripe. Cloomba does not store your card details. We receive confirmation of payment and payout-related data from Stripe.
 
@@ -47,6 +51,7 @@ Cloomba is operated by **WhiteTown s.r.o.**, Narcisova 38, 821 01 Bratislava, Sl
 | Sending push notifications you have enabled | Consent (Art. 6(1)(a)) |
 | Sending notifications to a Telegram account you connect | Consent (Art. 6(1)(a)) |
 | Operating the platform securely and preventing abuse | Legitimate interests (Art. 6(1)(f)) |
+| Anonymous analytics by country, language, app and age group | Legitimate interests (Art. 6(1)(f)) |
 | Complying with legal obligations (VAT, accounting) | Legal obligation (Art. 6(1)(c)) |
 
 We do not use your data for advertising or sell it to third parties.
@@ -68,12 +73,13 @@ We share data only where necessary to operate the service:
 - **Google Wallet (optional)** — only if you add a ticket to Google Wallet: the ticket (event, date, venue and the name on it) is sent to Google.
 - **Telegram (optional)** — only if you sign in with Telegram or connect your Telegram account in Settings → Preferences. When you sign in with Telegram, Telegram FZ-LLC, which operates outside the EU, sends us your Telegram user ID, chat ID, username and name. When you connect it for notifications, we share your Telegram chat ID and the content of the notifications you have enabled for Telegram with Telegram FZ-LLC. This is optional, based on your consent, and you can disconnect notifications at any time.
 - **LinkedIn (optional)** — only if you connect your LinkedIn account in Settings → Profile to share events there. We keep the link to your LinkedIn account and send LinkedIn the posts you choose to publish. You can disconnect it at any time.
+- **AI assistants (optional)** — only if you connect an assistant such as Claude or ChatGPT to your Cloomba account. The company that runs the assistant receives what the assistant reads on Cloomba at your request, such as your events and guest lists, and handles it under its own privacy policy. You decide what to ask the assistant, and you can disconnect it at any time in Settings → Profile, under Connected assistants.
 
 All processors are contractually bound to handle your data in accordance with GDPR.
 
 **Address search.** When you search for a place (a venue, a city) or drop a pin on a map, our server sends that text or those coordinates to Photon (komoot), Nominatim (OpenStreetMap), Geoapify or Google Places to find the address. They receive only the search, never who made it.
 
-We do not transfer personal data outside the European Economic Area except where a valid transfer mechanism applies (e.g. Standard Contractual Clauses with Stripe, Google and Anthropic), or where you have explicitly chosen to sign in with Telegram or receive notifications via Telegram, which we rely on your consent to do (Art. 49(1)(a) GDPR).
+We do not transfer personal data outside the European Economic Area except where a valid transfer mechanism applies (e.g. Standard Contractual Clauses with Stripe, Google and Anthropic), or where you have explicitly chosen to sign in with Telegram, to receive notifications via Telegram, or to connect an AI assistant run by a company outside the EEA, which we rely on your consent to do (Art. 49(1)(a) GDPR).
 
 ---
 
@@ -86,6 +92,8 @@ When you RSVP to an event, the organizer can see your name, profile photo, RSVP 
 This is separate from the email address on your Cloomba account, which we do **not** give to an event's organizers. **Community memberships are the exception:** when you join a community's membership, its organizers see your name, your account email and your answers to the community's questions. Following a community shares nothing with them. We may email you on an organizer’s behalf — an invitation, or an announcement about an event you are attending — without disclosing your address to them. Every such email carries an unsubscribe link.
 
 **Other attendees.** An organizer can choose to make the guest list visible to the people attending. Other attendees then see your name and profile photo — never your email address, phone number, registration answers, or what you paid.
+
+**Organizers' assistants.** An organizer who connects an AI assistant can have it read their events' guest lists and their communities' members, as they can on Cloomba. Your email address, phone number and registration answers reach the assistant only when the organizer asks for them. The organizer remains the controller of this data.
 
 ---
 
