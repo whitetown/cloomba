@@ -8,13 +8,13 @@ status: published
 generated: from whitetown/cloomba-content — do not edit here, open an issue instead
 ---
 
-By default, an event's photos are visible to confirmed guests and staff only. You can flip a single setting to show them to everyone who can already see the event — useful when you want photos from a public event to spread, or when an unlisted album should be visible to friends who didn't make it.
+On a new event, the photos are visible to everyone who can see the event — useful when you want photos from a public event to spread, or when an unlisted album should be visible to friends who didn't make it. You can flip a single setting to show them to confirmed guests and staff only.
 
 ---
 
 ### The "Make photos public" setting
 
-In **Manage › Overview**, in the **Options** card, turn on **Make photos public** (in the app, the same switch is on the event's **Manage** screen). From that moment, anyone who can see the event page can see its photos — automatically bounded by the event's visibility:
+**Make photos public** is in **Manage › Overview**, in the **Options** card (in the app, the same switch is on the event's **Manage** screen). While it is on, anyone who can see the event page can see its photos — automatically bounded by the event's visibility:
 
 | Event visibility | Public photos are visible to |
 |---|---|
@@ -37,7 +37,7 @@ The consent is recorded per person per event. If you change the setting later, g
 
 ---
 
-### Switching back to guests only
+### Switching to guests only
 
 You can turn **Make photos public** off at any time. The photos are hidden from non-guests immediately; nothing is deleted.
 

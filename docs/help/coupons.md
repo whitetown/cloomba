@@ -49,7 +49,7 @@ On an embedded event, put `coupon=` in the `src` URL or `data-cloomba-coupon` on
 
 ### Attendee experience
 
-On the RSVP screen, attendees see a **Have a code?** field. Entering a valid code shows the new total before they pay. Invalid, expired, or used-up codes are rejected with a clear message.
+On the RSVP screen, attendees see a **Have a coupon code?** field. Entering a valid code shows the new total before they pay. Invalid, expired, or used-up codes are rejected with a clear message.
 
 ---
 

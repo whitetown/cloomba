@@ -167,3 +167,15 @@ The same pages are published on [cloomba.com](https://cloomba.com).
 - [Acceptable Use Policy](legal/acceptable-use.md)
 - [Data Processing Notes for Organizers](legal/dpa-for-organizers.md)
 - [Stripe Connect Terms for Paid Organizers](legal/stripe-connect-terms.md)
+
+## Articles
+
+### Build notes
+- [Your phone writes your location into every photo](articles/your-phone-writes-your-location.md)
+- [30 GB in 15 days: what crawlers cost a server-rendered site](articles/what-crawlers-cost.md)
+
+### Essays
+- [What happens at the event stays at the event](articles/what-happens-at-the-event.md)
+
+### Stories
+- [Someone asked for a feature. So we built it.](articles/call-for-papers-small-conference.md)

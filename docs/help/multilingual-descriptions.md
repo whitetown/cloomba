@@ -10,7 +10,7 @@ generated: from whitetown/cloomba-content — do not edit here, open an issue in
 
 Running an event for people who read different languages? Write one description with a section per language. Each visitor sees the section matching the language they are using Cloomba in — on one event page, with one link and one guest list.
 
-Nothing is translated for you. You write each section yourself.
+You write each section yourself. On a public event, a visitor whose browser or phone is set to a language you did not cover can press **Translate** to read the title and description in it.
 
 ---
 

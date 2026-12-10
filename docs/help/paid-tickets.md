@@ -41,7 +41,7 @@ Once connected, it becomes your personal calendar's default account, and your pa
 
 Cloomba charges **a percentage of the ticket price** plus standard payment processing (the exact rate depends on the card type and country). These fees are deducted from your payout — attendees pay exactly the price you set.
 
-The exact net payout is shown in **Manage › Registration** before you publish, so there are no surprises. For more detail see [How Cloomba fees work](/help/pricing-fees).
+For more detail see [How Cloomba fees work](/help/pricing-fees).
 
 ---
 

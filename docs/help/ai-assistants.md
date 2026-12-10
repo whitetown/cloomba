@@ -29,13 +29,17 @@ Connect your Cloomba account to an AI assistant such as Claude, ChatGPT or Gemin
 
 ### Connecting your assistant
 
-You connect once, from the assistant:
+You connect once, from the assistant.
+
+Cloomba is listed in [Claude's directory](https://claude.ai/directory/cloomba). Open it, click **Connect**, then sign in to Cloomba if asked and click **Allow**.
+
+Other assistants connect by address:
 
 1. In your assistant's settings, add a new connection with the address `https://mcp.cloomba.com`.
 2. The assistant opens a Cloomba page. Sign in if asked, check that the page names your assistant, and click **Allow**.
 3. Ask your question in a chat. Some assistants ask you to switch Cloomba on in the chat first.
 
-Each assistant's own help explains where to add the connection: [Claude](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp), [ChatGPT](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt), [Gemini](https://support.google.com/gemini/answer/17209137). **Connected assistants** in your [profile settings](/me) walks you through it for Claude, ChatGPT, Gemini, Claude Code and Cursor.
+Each assistant's own help explains where to add the connection: [ChatGPT](https://help.openai.com/en/articles/12584461-connecting-custom-mcp-servers-in-chatgpt), [Gemini](https://support.google.com/gemini/answer/17209137). **Connected assistants** in your [profile settings](/me) walks you through it for Claude, ChatGPT, Gemini, Claude Code and Cursor.
 
 ---
 

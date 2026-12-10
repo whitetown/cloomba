@@ -27,7 +27,7 @@ Anyone who may upload sees **Add photos** in the section's header — even befor
 
 ### Who can see the photos
 
-By default, the photos are visible to confirmed guests and staff only. Turn on **Make photos public** in the same **Options** card to show them to everyone who can see the event page — useful for public events where you want to showcase the event to people who did not attend. See [Making event photos public](/help/make-photos-public).
+On a new event, **Make photos public** is on: everyone who can see the event page can see its photos, people who did not attend included. Turn it off in the same **Options** card to show the photos to confirmed guests and staff only. See [Making event photos public](/help/make-photos-public).
 
 ---
 

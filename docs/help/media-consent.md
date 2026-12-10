@@ -38,4 +38,4 @@ As an organizer, you are responsible for the photos and videos posted on your ev
 
 ### Public photos
 
-If you turn on **Make photos public** (Manage › Overview › **Options**), the photos become visible to anyone who can view your event page — not just registered guests. Keep this in mind when deciding whether to make them public for public events.
+While **Make photos public** is on (Manage › Overview › **Options**), the photos are visible to anyone who can view your event page — not just registered guests. It is on for a new event. Keep this in mind when deciding whether to leave them public for public events.

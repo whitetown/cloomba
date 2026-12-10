@@ -10,6 +10,8 @@ generated: from whitetown/cloomba-content — do not edit here, open an issue in
 
 Cloomba runs a remote MCP (Model Context Protocol) server at `https://mcp.cloomba.com`. MCP clients that support remote servers and OAuth connect to it: Claude, ChatGPT, Gemini, Claude Code, Cursor and others. The person signs in with their Cloomba account, and the client's model gets tools that act as that person. For the step-by-step version, see [Use Cloomba from an AI assistant](/help/ai-assistants).
 
+Cloomba is listed in [Claude's directory](https://claude.ai/directory/cloomba) and, as `com.cloomba/mcp`, in the [official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers?search=com.cloomba/mcp).
+
 ---
 
 ### Transport

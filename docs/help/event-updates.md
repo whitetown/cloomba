@@ -8,7 +8,7 @@ status: published
 generated: from whitetown/cloomba-content — do not edit here, open an issue instead
 ---
 
-Event updates are announcements you post to everyone who has registered for your event. Use them to share important news, remind guests about logistics, or keep the community engaged before and after the event.
+Event updates are announcements you post to the guests of your event. Use them to share important news, remind guests about logistics, or keep the community engaged before and after the event.
 
 ---
 
@@ -20,7 +20,7 @@ Event updates are announcements you post to everyone who has registered for your
 - Posting a thank-you or follow-up after the event
 - Sharing recordings, slides, or photos afterwards
 
-Updates are separate from the event description. They appear under the description on the event page and are delivered as notifications to registered guests.
+Updates are separate from the event description. They appear under the description on the event page and are delivered as notifications to the people you choose.
 
 ---
 
@@ -28,13 +28,13 @@ Updates are separate from the event description. They appear under the descripti
 
 Press **Post** under the date on your event page, then write your update. You can use the same markdown formatting as the event description — headings, bold, bullet lists, links, and tables.
 
-Once posted, all registered guests are notified immediately.
+Once posted, the people you chose are notified immediately.
 
 ---
 
 ### Who receives updates
 
-Everyone who has an active registration at the time you post — confirmed guests, approved guests, and guests on the waitlist. People who have cancelled their RSVP do not receive updates.
+Confirmed guests, unless you choose otherwise. In **Who sees this**, you can add people on the waitlist, people whose registration is pending, and people you invited, or pick ticket types to reach only the guests who hold them. People who have cancelled their RSVP do not receive updates.
 
 ---
 
